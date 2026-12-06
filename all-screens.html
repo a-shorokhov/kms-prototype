@@ -16,13 +16,13 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  background: #E5E5E5;
+  background: #141414;
   color: #141414;
   -webkit-font-smoothing: antialiased;
   print-color-adjust: exact;
   -webkit-print-color-adjust: exact;
 }
-.slide { margin: 0 auto 32px; 
+.slide {
   width: 1440px;
   height: 900px;
   background: #F5F5F5;
@@ -274,71 +274,31 @@ tr:last-child td { border-bottom: none; }
   font-size: 11.5px; color: #262626; padding: 2.5px 4px; border-radius: 4px; line-height: 1.3;
 }
 .toc-link b { color: #141414; font-weight: 700; min-width: 20px; }
+
+html, body { background: #1E1E1E !important; padding: 0; margin: 0; }
+body { display: flex; flex-direction: column; align-items: center; gap: 48px; padding: 48px 0; }
+.slide {
+  width: 1440px !important;
+  height: 810px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: #FFFFFF !important;
+  overflow: hidden !important;
+}
+.viewport {
+  width: 1440px !important;
+  height: 810px !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
 </style>
 </head><body>
-    <section class="slide" id="toc" style="background:#FFFFFF;padding:28px 34px">
-      <div class="row-between" style="padding-bottom:16px;border-bottom:2px solid #141414">
-        <div class="row" style="gap:14px">
-          <div style="transform:scale(1.25)">
-<svg width="28" height="24" viewBox="0 0 36 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/>
-  <path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/>
-  <path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/>
-  <circle cx="32" cy="23.5" r="2" fill="#141414"/>
-  <path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
-</svg>
-</div>
-          <div>
-            <div style="font-size:26px;font-weight:800;letter-spacing:-0.02em;color:#141414">
-              Модуль (KMS) — Интерактивный атлас экранов
-            </div>
-            <div class="sub" style="margin-top:2px">
-              Полное покрытие backend API (50 эндпоинтов, 11 групп) • Вайрфреймы, состояния, модалки и скелетоны
-            </div>
-          </div>
-        </div>
-        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
-          <div class="row" style="gap:8px">
-            <span class="badge b-dark">36 экранов</span>
-            <span class="badge b-done">Сетка: margin 24 / gutter 24</span>
-            <span class="badge b-done">Шрифт: Inter</span>
-          </div>
-          <div class="muted">Акцент: #141414 • Палитра: #FFFFFF / #EBEBEB / #141414 • Нажмите на любой пункт для перехода</div>
-        </div>
-      </div>
-
-      <div class="toc-grid" style="grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px;flex:1">
-        <div class="toc-sec"><div class="toc-sec-h">1. Аутентификация и пользователи</div><a class="toc-link" href="#s01"><b>01</b><span>Регистрация и валидация ошибок</span></a><a class="toc-link" href="#s02"><b>02</b><span>Вход в систему (JWT)</span></a><a class="toc-link" href="#s03"><b>03</b><span>Профиль: просмотр, правка, удаление</span></a><a class="toc-link" href="#s04"><b>04</b><span>Справочник пользователей и карточка</span></a></div><div class="toc-sec"><div class="toc-sec-h">2. Образовательные модули</div><a class="toc-link" href="#s05"><b>05</b><span>Список модулей — сетка карточек</span></a><a class="toc-link" href="#s06"><b>06</b><span>Список модулей — пустое состояние</span></a><a class="toc-link" href="#s07"><b>07</b><span>Список модулей — скелетон загрузки</span></a><a class="toc-link" href="#s08"><b>08</b><span>Модалка создания модуля</span></a><a class="toc-link" href="#s09"><b>09</b><span>Меню действий, правка и удаление модуля</span></a></div><div class="toc-sec"><div class="toc-sec-h">3. Запуски модуля (Таблица + Карточки)</div><a class="toc-link" href="#s10"><b>10</b><span>Запуски — таблица + меню действий</span></a><a class="toc-link" href="#s11"><b>11</b><span>Запуски — вид карточками (эксперт)</span></a><a class="toc-link" href="#s12"><b>12</b><span>Запуски — пустое состояние</span></a><a class="toc-link" href="#s13"><b>13</b><span>Запуски — скелетон загрузки</span></a><a class="toc-link" href="#s14"><b>14</b><span>Мастер создания запуска (Шаг 1)</span></a><a class="toc-link" href="#s15"><b>15</b><span>Мастер копирования запуска + материалы</span></a></div><div class="toc-sec"><div class="toc-sec-h">4. Рабочее пространство и форма запуска</div><a class="toc-link" href="#s16"><b>16</b><span>Обзор запуска, статусы и удаление</span></a><a class="toc-link" href="#s17"><b>17</b><span>Форма запуска — вкладка «Паспорт»</span></a><a class="toc-link" href="#s18"><b>18</b><span>Форма запуска — «Образовательный замысел»</span></a><a class="toc-link" href="#s19"><b>19</b><span>Форма запуска — вкладка «Проект»</span></a><a class="toc-link" href="#s20"><b>20</b><span>Контекст прошлого запуска</span></a></div><div class="toc-sec"><div class="toc-sec-h">5. Разделы и материалы</div><a class="toc-link" href="#s21"><b>21</b><span>Разделы и материалы + меню действий</span></a><a class="toc-link" href="#s22"><b>22</b><span>Модалки разделов: создать/править/удалить</span></a><a class="toc-link" href="#s23"><b>23</b><span>Модалка загрузки материала</span></a><a class="toc-link" href="#s24"><b>24</b><span>Карточка материала, правка и замена файла</span></a><a class="toc-link" href="#s25"><b>25</b><span>Копирование и удаление материала</span></a><a class="toc-link" href="#s26"><b>26</b><span>Разделы и материалы — скелетон и пустое</span></a></div><div class="toc-sec"><div class="toc-sec-h">6. Заметки, рефлексия и ИИ-ретроспектива</div><a class="toc-link" href="#s27"><b>27</b><span>Заметки — список, фильтры и просмотр</span></a><a class="toc-link" href="#s28"><b>28</b><span>Модалка создания/правки и удаления заметки</span></a><a class="toc-link" href="#s29"><b>29</b><span>Ручная итоговая рефлексия запуска</span></a><a class="toc-link" href="#s30"><b>30</b><span>ИИ-ретроспектива, сравнение и история</span></a><a class="toc-link" href="#s31"><b>31</b><span>ИИ-ретроспектива и заметки — скелетон/пустое</span></a></div><div class="toc-sec"><div class="toc-sec-h">7. Библиотека S3, ИИ-поиск и UI Kit</div><a class="toc-link" href="#s32"><b>32</b><span>Библиотека файлов S3 и переиндексация</span></a><a class="toc-link" href="#s33"><b>33</b><span>Библиотека — скелетон и конфликт 409</span></a><a class="toc-link" href="#s34"><b>34</b><span>ИИ-ассистент (RAG) — ответ с источниками</span></a><a class="toc-link" href="#s35"><b>35</b><span>ИИ-ассистент — скелетон и no_sources</span></a><a class="toc-link" href="#s36"><b>36</b><span>UI Kit, состояния и матрица 50/50 API</span></a></div>
-        <div class="toc-sec" style="background:#F5F5F5;border:1.5px solid #141414;justify-content:space-between">
-          <div>
-            <div class="toc-sec-h">Сквозные демоданные</div>
-            <div style="font-size:11.5px;color:#333;line-height:1.55;margin-top:6px">
-              <b>Пользователь:</b> a_shorokhov<br/>
-              <b>Почта:</b> a.shorokhov@edu-campus.ru<br/>
-              <b>Модуль #1:</b> Вайб-кодинг и инструменты AI-разработки (3 запуска)<br/>
-              <b>Запуски:</b> Весна 2027 (Черновик), Осень 2026 (В процессе), Осень 2025 (Завершён)<br/>
-              <b>Новое (эксперт):</b> Переключение запусков «Таблица / Карточки» (экраны 10–11)
-            </div>
-          </div>
-          <div style="padding-top:8px;border-top:1px solid #D4D4D4;font-size:11px;color:#555">
-            Репозиторий: github.com/a-shorokhov/knowledge-management-system
-          </div>
-        </div>
-      </div>
-    </section>
+    
     
     <section class="slide" id="s01">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">01</span>
-          <span class="slide-title">Регистрация аккаунта и валидация ошибок</span>
-          <span class="slide-sec">• Аутентификация</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /auth/register</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:24px;background:#FAFAFA">
       <div class="card" style="align-items:center;justify-content:center;padding:32px;gap:14px">
@@ -385,17 +345,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s02">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">02</span>
-          <span class="slide-title">Вход в систему (OAuth2 / JWT)</span>
-          <span class="slide-sec">• Аутентификация</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /auth/login</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div style="flex:1;display:flex;align-items:center;justify-content:center;background:#FFFFFF;padding:24px">
       <div style="width:400px;display:flex;flex-direction:column;align-items:center;gap:14px">
@@ -425,17 +375,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s03">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">03</span>
-          <span class="slide-title">Профиль пользователя: просмотр, редактирование и удаление</span>
-          <span class="slide-sec">• Пользователи</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /auth/me • PATCH /users/{id} • DELETE /users/{id}</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -498,17 +438,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s04">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">04</span>
-          <span class="slide-title">Справочник пользователей и карточка преподавателя</span>
-          <span class="slide-sec">• Пользователи</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /users • GET /users/{id}</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -593,17 +523,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s05">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">05</span>
-          <span class="slide-title">Список модулей — сетка карточек (margin 24 / gutter 24)</span>
-          <span class="slide-sec">• Модули</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /modules</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -723,17 +643,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s06">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">06</span>
-          <span class="slide-title">Список модулей — пустое состояние</span>
-          <span class="slide-sec">• Модули</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /modules (пустой список)</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -774,17 +684,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s07">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">07</span>
-          <span class="slide-title">Список модулей — скелетон загрузки</span>
-          <span class="slide-sec">• Модули</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /modules (Loading Skeleton)</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -908,17 +808,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s08">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">08</span>
-          <span class="slide-title">Модалка создания образовательного модуля</span>
-          <span class="slide-sec">• Модули</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /modules</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1027,17 +917,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s09">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">09</span>
-          <span class="slide-title">Меню действий, редактирование и удаление модуля</span>
-          <span class="slide-sec">• Модули</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">PATCH /modules/{id} • DELETE /modules/{id}</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1100,17 +980,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s10">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">10</span>
-          <span class="slide-title">Страница модуля: список запусков — таблица и меню действий</span>
-          <span class="slide-sec">• Запуски модуля</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /modules/{id} • GET /modules/{id}/launches</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1203,17 +1073,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s11">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">11</span>
-          <span class="slide-title">Страница модуля: список запусков — отображение карточками (эксперт)</span>
-          <span class="slide-sec">• Запуски модуля</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /modules/{id}/launches (Cards View)</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1339,17 +1199,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s12">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">12</span>
-          <span class="slide-title">Страница модуля — пустое состояние списка запусков</span>
-          <span class="slide-sec">• Запуски модуля</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /modules/{id}/launches (пусто)</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1408,17 +1258,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s13">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">13</span>
-          <span class="slide-title">Страница модуля — скелетон загрузки запусков</span>
-          <span class="slide-sec">• Запуски модуля</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /modules/{id}/launches (Skeleton)</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1493,17 +1333,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s14">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">14</span>
-          <span class="slide-title">Мастер создания запуска — Основные сведения</span>
-          <span class="slide-sec">• Запуски модуля</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /modules/{id}/launches</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1567,17 +1397,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s15">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">15</span>
-          <span class="slide-title">Мастер копирования запуска — Основные сведения и Материалы</span>
-          <span class="slide-sec">• Запуски модуля</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /launches/{id}/copy</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1642,17 +1462,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s16">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">16</span>
-          <span class="slide-title">Обзор запуска: смена статуса, правка и удаление</span>
-          <span class="slide-sec">• Рабочее пространство</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /launches/{id} • PATCH /launches/{id} • DELETE /launches/{id}</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1724,17 +1534,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s17">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">17</span>
-          <span class="slide-title">Форма проектирования — вкладка «Паспорт» (версия шаблона 1)</span>
-          <span class="slide-sec">• Форма запуска</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /launch-design/template • GET/PUT /launches/{id}/design</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1793,17 +1593,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s18">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">18</span>
-          <span class="slide-title">Форма проектирования — вкладка «Образовательный замысел»</span>
-          <span class="slide-sec">• Форма запуска</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /launches/{id}/design • PUT /launches/{id}/design</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1869,17 +1659,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s19">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">19</span>
-          <span class="slide-title">Форма проектирования — вкладка «Проект»</span>
-          <span class="slide-sec">• Форма запуска</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /launches/{id}/design • PUT /launches/{id}/design</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -1953,17 +1733,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s20">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">20</span>
-          <span class="slide-title">Контекст источника копирования (copied_from_launch_id)</span>
-          <span class="slide-sec">• Контекст прошлого запуска</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /launches/{id}/previous-context</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2030,17 +1800,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s21">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">21</span>
-          <span class="slide-title">Разделы и материалы запуска + фильтры и меню действий</span>
-          <span class="slide-sec">• Разделы и материалы</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /sections • GET /materials • /download</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2133,17 +1893,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s22">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">22</span>
-          <span class="slide-title">Модалки управления разделами: создание, правка и удаление</span>
-          <span class="slide-sec">• Разделы</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /launches/{id}/sections • PATCH /sections/{id} • DELETE /sections/{id}</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2202,17 +1952,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s23">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">23</span>
-          <span class="slide-title">Модалка загрузки учебного материала</span>
-          <span class="slide-sec">• Материалы</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /launches/{id}/materials</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2269,17 +2009,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s24">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">24</span>
-          <span class="slide-title">Карточка материала: просмотр, правка и замена файла</span>
-          <span class="slide-sec">• Материалы</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /materials/{id} • PATCH /materials/{id} • PUT /materials/{id}/file</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2345,17 +2075,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s25">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">25</span>
-          <span class="slide-title">Копирование материала в другой запуск и удаление материала</span>
-          <span class="slide-sec">• Материалы</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /materials/{id}/copy • DELETE /materials/{id}</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2413,17 +2133,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s26">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">26</span>
-          <span class="slide-title">Скелетон загрузки и пустое состояние материалов</span>
-          <span class="slide-sec">• Разделы и материалы</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /launches/{id}/sections • GET /launches/{id}/materials</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2476,17 +2186,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s27">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">27</span>
-          <span class="slide-title">Заметки запуска: список, фильтры по статусу/приоритету и просмотр</span>
-          <span class="slide-sec">• Заметки</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /launches/{id}/notes • GET /notes/{id} • PATCH /notes/{id}</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2563,17 +2263,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s28">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">28</span>
-          <span class="slide-title">Модалка создания, редактирования и удаления заметки</span>
-          <span class="slide-sec">• Заметки</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /launches/{id}/notes • PATCH /notes/{id} • DELETE /notes/{id}</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2625,17 +2315,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s29">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">29</span>
-          <span class="slide-title">Ручная итоговая рефлексия запуска</span>
-          <span class="slide-sec">• Ручная рефлексия</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /launches/{id}/reflection • PUT /launches/{id}/reflection</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2695,17 +2375,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s30">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">30</span>
-          <span class="slide-title">ИИ-ретроспектива: генерация, сравнение запусков и история</span>
-          <span class="slide-sec">• ИИ-ретроспектива</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /launches/{id}/ai-retrospectives • GET /launches/{id}/ai-retrospectives</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2782,17 +2452,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s31">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">31</span>
-          <span class="slide-title">Скелетон генерации ИИ-ретроспективы и пустые состояния</span>
-          <span class="slide-sec">• ИИ-ретроспектива и заметки</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /ai-retrospectives (Loading) • GET /notes (Empty)</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -2850,17 +2510,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s32">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">32</span>
-          <span class="slide-title">Библиотека физических файлов S3, индексация и шторка файла</span>
-          <span class="slide-sec">• Библиотека S3</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /stored-files • GET /stored-files/{id} • POST /reindex • GET /download • DELETE</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -3011,17 +2661,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s33">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">33</span>
-          <span class="slide-title">Библиотека файлов — скелетон загрузки и ошибка конфликта 409</span>
-          <span class="slide-sec">• Библиотека S3</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">GET /stored-files (Skeleton) • DELETE /stored-files/{id} (409 FileInUse)</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -3110,17 +2750,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s34">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">34</span>
-          <span class="slide-title">ИИ-ассистент — стартовый экран и выбор области поиска (запуски)</span>
-          <span class="slide-sec">• ИИ-ассистент (RAG)</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /ai/ask (scope: module_id / launch_id)</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -3190,17 +2820,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s35">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">35</span>
-          <span class="slide-title">ИИ-ассистент — ответ с источниками, скелетон и no_sources</span>
-          <span class="slide-sec">• ИИ-ассистент (RAG)</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">POST /ai/ask (ok / Loading / no_sources)</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div class="app-topbar">
       <div class="brand">
@@ -3262,17 +2882,7 @@ tr:last-child td { border-bottom: none; }
     </section>
     
     <section class="slide" id="s36">
-      <header class="slide-bar">
-        <div class="slide-title-wrap">
-          <span class="slide-num">36</span>
-          <span class="slide-title">UI Kit, состояния компонентов и матрица покрытия 50/50 ручек</span>
-          <span class="slide-sec">• Дизайн-система и покрытие API</span>
-        </div>
-        <div class="slide-right">
-          <span class="api-chip">All 11 API groups • 50/50 endpoints</span>
-          <a class="toc-back" href="#toc">↑ Оглавление</a>
-        </div>
-      </header>
+      
       <div class="viewport">
     <div style="flex:1;padding:24px;display:grid;grid-template-columns:1fr 1.55fr;gap:24px;background:#FFFFFF">
       <div style="display:flex;flex-direction:column;gap:16px">
