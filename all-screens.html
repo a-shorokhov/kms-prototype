@@ -1203,43 +1203,235 @@ tr:last-child td { border-bottom: none; }
       <aside class="sidebar"><div class="nav active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
       <main class="main">
       <div class="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Вайб-кодинг и инструменты AI-разработки</div>
-      <div class="between" style="position:relative">
+      <div class="between">
         <div class="row"><div class="h1">Весна 2027</div><span class="bdg b-dr" style="height:32px;padding:0 12px">Черновик ▾</span></div>
-        <div class="row"><div class="btn btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Копировать</div><div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Сохранить</div><div class="btn btn-err"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить</div></div>
-        <div class="dd" style="top:44px;left:184px;width:192px">
-          <div class="dd-i h">● Черновик</div><div class="dd-i">○ В процессе</div><div class="dd-i">○ Завершён</div>
-        </div>
+        <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
       </div>
       <div class="tabs"><div class="tab active">Обзор</div><div class="tab ">Форма запуска</div><div class="tab ">Разделы и материалы</div><div class="tab ">Заметки (3)</div><div class="tab ">Рефлексия</div><div class="tab ">Ретроспектива</div><div class="tab ">Прошлый запуск</div></div>
       <div class="g8-4" style="align-items:start">
-        <div class="card">
-          <div class="h3">Основные параметры</div>
+        <div class="card" style="gap:20px">
+          <div class="h3">Основные сведения</div>
           <div style="display:grid;grid-template-columns:228px 228px 228px;gap:16px">
-            <div class="field"><span class="lbl">Год и семестр</span><div class="inp">2027 • Весна</div></div>
-            <div class="field"><span class="lbl">Период проведения</span><div class="inp">01.04 — 31.05.2027</div></div>
-            <div class="field"><span class="lbl">Участники</span><div class="inp">24</div></div>
+            <div style="background:#F7F7F7;border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:4px">
+              <span class="muted">Год и семестр</span><div class="t14" style="font-weight:700">2027 • Весна</div>
+            </div>
+            <div style="background:#F7F7F7;border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:4px">
+              <span class="muted">Период проведения</span><div class="t14" style="font-weight:700">01.04 — 31.05.2027</div>
+            </div>
+            <div style="background:#F7F7F7;border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:4px">
+              <span class="muted">Участники</span><div class="t14" style="font-weight:700">24 студента</div>
+            </div>
           </div>
-          <div class="field"><span class="lbl">Что изменилось</span><div class="ta">Добавлен блок по локальным LLM и проверке безопасности сгенерированного кода; переработан практический кейс недели 3.</div></div>
-          <div class="field"><span class="lbl">Причина изменений</span><div class="ta">По итогам рефлексии «Осень 2026» студенты тратили много времени на настройку окружения.</div></div>
+          <div style="height:2px;background:#F0F0F0"></div>
+          <div class="col" style="gap:4px">
+            <span class="lbl" style="color:#666666">Описание запуска</span>
+            <div class="t14">Обновлённый поток модуля с упором на верификацию сгенерированного кода, работу с локальными моделями и парное код-ревью.</div>
+          </div>
+          <div class="col" style="gap:4px">
+            <span class="lbl" style="color:#666666">Что изменилось</span>
+            <div class="t14">Добавлен блок по локальным LLM и проверке безопасности сгенерированного кода; переработан практический кейс недели 3.</div>
+          </div>
+          <div class="col" style="gap:4px">
+            <span class="lbl" style="color:#666666">Причина изменений</span>
+            <div class="t14">По итогам рефлексии «Осень 2026» студенты тратили много времени на настройку окружения.</div>
+          </div>
         </div>
-        <div class="col">
+        <div class="col" style="gap:24px">
           <div class="card-g">
             <div class="h3">Сводка</div>
-            <div class="between t14"><span>Скопирован из</span><b>Осень 2026</b></div>
-            <div class="between t14"><span>Разделов и материалов</span><b>3 / 6</b></div>
-            <div class="between t14"><span>Заполнение формы</span><b>85%</b></div>
+            <div class="between t14"><span style="color:#666666">Скопирован из</span><b>Осень 2026</b></div>
+            <div class="between t14"><span style="color:#666666">Разделы</span><b>3</b></div>
+            <div class="between t14"><span style="color:#666666">Материалы</span><b>6</b></div>
+            <div class="between t14"><span style="color:#666666">Заметки</span><b>3</b></div>
+            <div class="between t14"><span style="color:#666666">Форма запуска</span><b>85%</b></div>
           </div>
-          <div class="card" style="border-color:#FECDD3;background:#FFFDFD">
-            <div class="h3" style="color:#E11D48">Удаление запуска</div>
-            <div class="muted">Удалит запуск и все его материалы. Неиспользуемые файлы в хранилище будут очищены автоматически.</div>
+          <div class="card">
+            <div class="between"><div class="h3">Из «Осень 2026»</div><span class="bdg b-dn">Источник</span></div>
+            <div class="sub">В прошлом запуске отмечены сложности с Docker на 3-й неделе — рекомендуется добавить devcontainer.</div>
+            <div><div class="btn btn-sm btn-o">Открыть прошлый запуск →</div></div>
           </div>
+        </div>
+      </div></main>
+      
+    </div>
+    
+    </section><section class="screen" id="s16a">
+    <div class="topbar">
+      <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
+      <div class="row">
+        <span class="muted">a_shorokhov</span>
+        <div class="avatar">АШ</div>
+      </div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><div class="nav active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
+      <main class="main">
+      <div class="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Вайб-кодинг и инструменты AI-разработки</div>
+      <div class="between">
+        <div class="row"><div class="h1">Весна 2027</div><span class="bdg b-dr" style="height:32px;padding:0 12px">Черновик ▾</span></div>
+        <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
+      </div>
+      <div class="tabs"><div class="tab active">Обзор</div><div class="tab ">Форма запуска</div><div class="tab ">Разделы и материалы</div><div class="tab ">Заметки (3)</div><div class="tab ">Рефлексия</div><div class="tab ">Ретроспектива</div><div class="tab ">Прошлый запуск</div></div>
+      <div class="g8-4" style="align-items:start">
+        <div class="card" style="gap:20px">
+          <div class="h3">Основные сведения</div>
+          <div style="display:grid;grid-template-columns:228px 228px 228px;gap:16px">
+            <div style="background:#F7F7F7;border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:4px">
+              <span class="muted">Год и семестр</span><div class="t14" style="font-weight:700">2027 • Весна</div>
+            </div>
+            <div style="background:#F7F7F7;border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:4px">
+              <span class="muted">Период проведения</span><div class="t14" style="font-weight:700">01.04 — 31.05.2027</div>
+            </div>
+            <div style="background:#F7F7F7;border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:4px">
+              <span class="muted">Участники</span><div class="t14" style="font-weight:700">24 студента</div>
+            </div>
+          </div>
+          <div style="height:2px;background:#F0F0F0"></div>
+          <div class="col" style="gap:4px">
+            <span class="lbl" style="color:#666666">Описание запуска</span>
+            <div class="t14">Обновлённый поток модуля с упором на верификацию сгенерированного кода, работу с локальными моделями и парное код-ревью.</div>
+          </div>
+          <div class="col" style="gap:4px">
+            <span class="lbl" style="color:#666666">Что изменилось</span>
+            <div class="t14">Добавлен блок по локальным LLM и проверке безопасности сгенерированного кода; переработан практический кейс недели 3.</div>
+          </div>
+          <div class="col" style="gap:4px">
+            <span class="lbl" style="color:#666666">Причина изменений</span>
+            <div class="t14">По итогам рефлексии «Осень 2026» студенты тратили много времени на настройку окружения.</div>
+          </div>
+        </div>
+        <div class="col" style="gap:24px">
+          <div class="card-g">
+            <div class="h3">Сводка</div>
+            <div class="between t14"><span style="color:#666666">Скопирован из</span><b>Осень 2026</b></div>
+            <div class="between t14"><span style="color:#666666">Разделы</span><b>3</b></div>
+            <div class="between t14"><span style="color:#666666">Материалы</span><b>6</b></div>
+            <div class="between t14"><span style="color:#666666">Заметки</span><b>3</b></div>
+            <div class="between t14"><span style="color:#666666">Форма запуска</span><b>85%</b></div>
+          </div>
+          <div class="card">
+            <div class="between"><div class="h3">Из «Осень 2026»</div><span class="bdg b-dn">Источник</span></div>
+            <div class="sub">В прошлом запуске отмечены сложности с Docker на 3-й неделе — рекомендуется добавить devcontainer.</div>
+            <div><div class="btn btn-sm btn-o">Открыть прошлый запуск →</div></div>
+          </div>
+        </div>
+      </div></main>
+      
+    </div>
+    <div class="dd" style="top:180px;right:24px;z-index:20">
+      <div class="dd-i h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Редактировать</div>
+      <div class="dd-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Скопировать запуск</div>
+      <div class="dd-sep"></div>
+      <div class="dd-i er"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить запуск</div>
+    </div>
+    </section><section class="screen" id="s16b">
+    <div class="topbar">
+      <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
+      <div class="row">
+        <span class="muted">a_shorokhov</span>
+        <div class="avatar">АШ</div>
+      </div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><div class="nav active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
+      <main class="main">
+      <div class="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Вайб-кодинг и инструменты AI-разработки</div>
+      <div class="between">
+        <div class="row"><div class="h1">Весна 2027</div><span class="bdg b-dr" style="height:32px;padding:0 12px">Черновик</span></div>
+        <div class="row"><div class="btn btn-g">Отмена</div><div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Сохранить</div></div>
+      </div>
+      <div class="tabs"><div class="tab active">Обзор</div><div class="tab ">Форма запуска</div><div class="tab ">Разделы и материалы</div><div class="tab ">Заметки (3)</div><div class="tab ">Рефлексия</div><div class="tab ">Ретроспектива</div><div class="tab ">Прошлый запуск</div></div>
+      <div class="g2" style="align-items:start">
+        <div class="col">
+          <div class="field"><span class="lbl">Название запуска</span><div class="inp foc">Весна 2027</div></div>
+          <div style="display:grid;grid-template-columns:274px 274px;gap:16px">
+            <div class="field"><span class="lbl">Год</span><div class="inp">2027</div></div>
+            <div class="field"><span class="lbl">Семестр</span><div class="inp">Весна</div></div>
+            <div class="field"><span class="lbl">Дата начала</span><div class="inp">01.04.2027</div></div>
+            <div class="field"><span class="lbl">Дата окончания</span><div class="inp">31.05.2027</div></div>
+            <div class="field"><span class="lbl">Статус</span><div class="sel">Черновик ▾</div></div>
+            <div class="field"><span class="lbl">Участники</span><div class="inp">24</div></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="field"><span class="lbl">Описание запуска</span><div class="ta">Обновлённый поток модуля с упором на верификацию сгенерированного кода, работу с локальными моделями и парное код-ревью.</div></div>
+          <div class="field"><span class="lbl">Что изменилось</span><div class="ta">Добавлен блок по локальным LLM и проверке безопасности сгенерированного кода; переработан практический кейс недели 3.</div></div>
+          <div class="field"><span class="lbl">Причина изменений</span><div class="ta">По итогам рефлексии «Осень 2026» студенты тратили много времени на настройку окружения.</div></div>
         </div>
       </div>
     </main>
       
     </div>
     
-    </section><section class="screen" id="s17">
+    </section><section class="screen" id="s16c">
+    <div class="topbar">
+      <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
+      <div class="row">
+        <span class="muted">a_shorokhov</span>
+        <div class="avatar">АШ</div>
+      </div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><div class="nav active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
+      <main class="main">
+      <div class="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Вайб-кодинг и инструменты AI-разработки</div>
+      <div class="between">
+        <div class="row"><div class="h1">Весна 2027</div><span class="bdg b-dr" style="height:32px;padding:0 12px">Черновик ▾</span></div>
+        <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
+      </div>
+      <div class="tabs"><div class="tab active">Обзор</div><div class="tab ">Форма запуска</div><div class="tab ">Разделы и материалы</div><div class="tab ">Заметки (3)</div><div class="tab ">Рефлексия</div><div class="tab ">Ретроспектива</div><div class="tab ">Прошлый запуск</div></div>
+      <div class="g8-4" style="align-items:start">
+        <div class="card" style="gap:20px">
+          <div class="h3">Основные сведения</div>
+          <div style="display:grid;grid-template-columns:228px 228px 228px;gap:16px">
+            <div style="background:#F7F7F7;border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:4px">
+              <span class="muted">Год и семестр</span><div class="t14" style="font-weight:700">2027 • Весна</div>
+            </div>
+            <div style="background:#F7F7F7;border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:4px">
+              <span class="muted">Период проведения</span><div class="t14" style="font-weight:700">01.04 — 31.05.2027</div>
+            </div>
+            <div style="background:#F7F7F7;border-radius:8px;padding:12px 16px;display:flex;flex-direction:column;gap:4px">
+              <span class="muted">Участники</span><div class="t14" style="font-weight:700">24 студента</div>
+            </div>
+          </div>
+          <div style="height:2px;background:#F0F0F0"></div>
+          <div class="col" style="gap:4px">
+            <span class="lbl" style="color:#666666">Описание запуска</span>
+            <div class="t14">Обновлённый поток модуля с упором на верификацию сгенерированного кода, работу с локальными моделями и парное код-ревью.</div>
+          </div>
+          <div class="col" style="gap:4px">
+            <span class="lbl" style="color:#666666">Что изменилось</span>
+            <div class="t14">Добавлен блок по локальным LLM и проверке безопасности сгенерированного кода; переработан практический кейс недели 3.</div>
+          </div>
+          <div class="col" style="gap:4px">
+            <span class="lbl" style="color:#666666">Причина изменений</span>
+            <div class="t14">По итогам рефлексии «Осень 2026» студенты тратили много времени на настройку окружения.</div>
+          </div>
+        </div>
+        <div class="col" style="gap:24px">
+          <div class="card-g">
+            <div class="h3">Сводка</div>
+            <div class="between t14"><span style="color:#666666">Скопирован из</span><b>Осень 2026</b></div>
+            <div class="between t14"><span style="color:#666666">Разделы</span><b>3</b></div>
+            <div class="between t14"><span style="color:#666666">Материалы</span><b>6</b></div>
+            <div class="between t14"><span style="color:#666666">Заметки</span><b>3</b></div>
+            <div class="between t14"><span style="color:#666666">Форма запуска</span><b>85%</b></div>
+          </div>
+          <div class="card">
+            <div class="between"><div class="h3">Из «Осень 2026»</div><span class="bdg b-dn">Источник</span></div>
+            <div class="sub">В прошлом запуске отмечены сложности с Docker на 3-й неделе — рекомендуется добавить devcontainer.</div>
+            <div><div class="btn btn-sm btn-o">Открыть прошлый запуск →</div></div>
+          </div>
+        </div>
+      </div></main>
+      
+    </div>
+    
+    <div class="ov"><div class="modal">
+      <div class="h2">Удалить запуск?</div>
+      <div class="sub">Запуск «Весна 2027» и все его разделы, материалы и заметки будут удалены без возможности восстановления.</div>
+      <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-err"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить запуск</div></div>
+    </div></div></section><section class="screen" id="s17">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
       <div class="row">
