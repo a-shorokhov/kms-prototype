@@ -63,7 +63,7 @@ body {
 .between { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .col { display: flex; flex-direction: column; gap: 16px; }
 /* Typography: strict even sizes and 4px-multiple line-heights */
-.h1 { font-size: 28px; line-height: 36px; font-weight: 800; color: #141414; letter-spacing: -0.02em; }
+.h1 { font-size: 28px; line-height: 36px; font-weight: 800; color: #141414; }
 .h2 { font-size: 20px; line-height: 28px; font-weight: 700; color: #141414; }
 .h3 { font-size: 16px; line-height: 24px; font-weight: 700; color: #141414; }
 .t14 { font-size: 14px; line-height: 20px; color: #262626; }
@@ -113,8 +113,8 @@ body {
   border-radius: 8px; font-size: 14px; line-height: 20px; color: #141414;
 }
 .err-t { font-size: 12px; line-height: 16px; color: #E11D48; font-weight: 500; }
-.tabs { height: 44px; display: flex; align-items: center; gap: 24px; border-bottom: 1px solid #DCDCDC; }
-.tab { height: 44px; display: inline-flex; align-items: center; font-size: 14px; line-height: 20px; font-weight: 500; color: #8C8C8C; border-bottom: 2px solid transparent; }
+.tabs { height: 44px; display: flex; align-items: center; gap: 16px; border-bottom: 1px solid #DCDCDC; }
+.tab { height: 44px; padding: 0 8px; display: inline-flex; align-items: center; font-size: 14px; line-height: 20px; font-weight: 500; color: #8C8C8C; border-bottom: 2px solid transparent; }
 .tab.active { color: #141414; font-weight: 700; border-bottom-color: #141414; }
 .seg { height: 40px; padding: 4px; background: #EFEFEF; border: 1px solid #DCDCDC; border-radius: 8px; display: inline-flex; align-items: center; gap: 4px; }
 .seg-i { height: 32px; padding: 0 12px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; font-size: 12px; line-height: 16px; font-weight: 600; color: #666666; }
@@ -148,16 +148,17 @@ tr:last-child td { border-bottom: none; }
 </style>
 </head><body><section class="screen" id="s01">
     <div style="width:1440px;height:810px;display:flex;align-items:center;justify-content:center;background:#FFFFFF">
-      <div style="width:400px;display:flex;flex-direction:column;align-items:center;gap:24px">
+      <div style="width:560px;display:flex;flex-direction:column;align-items:center;gap:24px">
         <div style="display:flex;flex-direction:column;align-items:center;gap:12px">
           <svg width="48" height="40" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg>
-          <div class="h1" style="text-align:center;font-size:24px;line-height:32px">Ваш помощник в проектировании модулей.</div>
+          <div class="h1" style="text-align:center;font-size:24px;line-height:32px;white-space:nowrap">Ваш помощник в проектировании модулей.</div>
           <div class="h2" style="color:#8C8C8C">Зарегистрируйтесь со своей почтой</div>
         </div>
         <div style="width:400px;display:flex;flex-direction:column;gap:16px">
           <div class="field"><span class="lbl">Имя пользователя</span><div class="inp ph">Придумайте имя пользователя...</div></div>
           <div class="field"><span class="lbl">Адрес электронной почты</span><div class="inp ph">Введите адрес электронной почты...</div></div>
-          <div class="field"><span class="lbl">Пароль</span><div class="inp ph">Придумайте пароль...</div>
+          <div class="field"><span class="lbl">Пароль</span>
+            <div class="inp ph" style="justify-content:space-between"><span>Придумайте пароль...</span><svg class="ic-eye" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666666" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div>
             <span class="muted">Пароль должен содержать не менее 8 символов, хотя бы одну цифру и одну заглавную букву</span>
           </div>
           <div class="btn btn-p" style="width:100%">Создать аккаунт</div>
@@ -166,31 +167,31 @@ tr:last-child td { border-bottom: none; }
       </div>
     </div></section><section class="screen" id="s01b">
     <div style="width:1440px;height:810px;display:flex;align-items:center;justify-content:center;background:#FFFFFF">
-      <div style="width:400px;display:flex;flex-direction:column;align-items:center;gap:24px">
+      <div style="width:560px;display:flex;flex-direction:column;align-items:center;gap:24px">
         <div style="display:flex;flex-direction:column;align-items:center;gap:12px">
           <svg width="48" height="40" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg>
-          <div class="h1" style="text-align:center;font-size:24px;line-height:32px">Ваш помощник в проектировании модулей.</div>
+          <div class="h1" style="text-align:center;font-size:24px;line-height:32px;white-space:nowrap">Ваш помощник в проектировании модулей.</div>
           <div class="h2" style="color:#8C8C8C">Зарегистрируйтесь со своей почтой</div>
         </div>
         <div style="width:400px;display:flex;flex-direction:column;gap:16px">
-          <div class="field"><span class="lbl">Имя пользователя</span><div class="inp err"><span>ash</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E11D48" stroke-width="2"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></svg></div><span class="err-t">Минимум 4 символа</span></div>
+          <div class="field"><span class="lbl">Имя пользователя</span><div class="inp err"><span>ash</span></div><span class="err-t">Минимум 4 символа</span></div>
           <div class="field"><span class="lbl">Адрес электронной почты</span><div class="inp foc">a.shorokhov@edu-campus.ru</div></div>
-          <div class="field"><span class="lbl">Пароль</span><div class="inp err"><span>••••••••</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E11D48" stroke-width="2"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></svg></div><span class="err-t">Добавьте заглавную букву и цифру</span></div>
+          <div class="field"><span class="lbl">Пароль</span><div class="inp err"><span>••••••••</span><svg class="ic-eye" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666666" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div><span class="err-t">Добавьте заглавную букву и цифру</span></div>
           <div class="btn btn-d" style="width:100%">Создать аккаунт</div>
           <div class="muted" style="text-align:center">Уже есть аккаунт? <u style="color:#141414;font-weight:600">Войти</u></div>
         </div>
       </div>
     </div></section><section class="screen" id="s02">
     <div style="width:1440px;height:810px;display:flex;align-items:center;justify-content:center;background:#FFFFFF">
-      <div style="width:400px;display:flex;flex-direction:column;align-items:center;gap:24px">
+      <div style="width:560px;display:flex;flex-direction:column;align-items:center;gap:24px">
         <div style="display:flex;flex-direction:column;align-items:center;gap:12px">
           <svg width="48" height="40" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg>
-          <div class="h1" style="text-align:center;font-size:24px;line-height:32px">С возвращением в Модуль.</div>
+          <div class="h1" style="text-align:center;font-size:24px;line-height:32px;white-space:nowrap">С возвращением в Модуль.</div>
           <div class="h2" style="color:#8C8C8C">Войдите в свой аккаунт</div>
         </div>
         <div style="width:400px;display:flex;flex-direction:column;gap:16px">
           <div class="field"><span class="lbl">Имя пользователя</span><div class="inp foc">a_shorokhov</div></div>
-          <div class="field"><span class="lbl">Пароль</span><div class="inp">••••••••••••</div></div>
+          <div class="field"><span class="lbl">Пароль</span><div class="inp" style="justify-content:space-between"><span>Alex1234</span><svg class="ic-eye-off" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666666" stroke-width="2"><path d="M17.94 17.94A10.94 10.94 0 0 1 12 19c-6.5 0-10-7-10-7a18.4 18.4 0 0 1 5.06-5.94M9.9 4.24A10.9 10.9 0 0 1 12 4c6.5 0 10 7 10 7a18.5 18.5 0 0 1-2.16 3.19M14.12 14.12a3 3 0 1 1-4.24-4.24"/><path d="M2 2l20 20"/></svg></div></div>
           <div class="btn btn-p" style="width:100%">Войти</div>
           <div class="muted" style="text-align:center">Нет аккаунта? <u style="color:#141414;font-weight:600">Зарегистрироваться</u></div>
         </div>
@@ -198,90 +199,116 @@ tr:last-child td { border-bottom: none; }
     </div></section><section class="screen" id="s03">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar active">АШ</div>
-        <div class="dd" style="top:48px;right:0">
+      </div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
+      <main class="main">
+      <div class="between" style="position:relative">
+        <div class="col" style="gap:4px"><div class="h1">Профиль</div><div class="sub">Данные вашей учётной записи</div></div>
+        <div class="row">
+          <div class="btn btn-o"><svg class="ic-logout" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg> Выйти</div>
+          <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
+        </div>
+        <div class="dd" style="top:52px;right:0">
+          <div class="dd-i h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Редактировать</div>
+          <div class="dd-sep"></div>
+          <div class="dd-i er"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить аккаунт</div>
+        </div>
+      </div>
+      <div class="card" style="width:564px">
+        <div class="row">
+          <div class="avatar" style="width:56px;height:56px;font-size:18px;border-radius:12px">АШ</div>
+          <div class="col" style="gap:4px"><div class="h2">a_shorokhov</div><div class="muted">7 модулей • 8 файлов</div></div>
+        </div>
+        <div class="col" style="gap:12px;border-top:1px solid #EAEAEA;padding-top:16px">
+          <div class="between"><span class="muted">Имя пользователя</span><b class="t14">a_shorokhov</b></div>
+          <div class="between"><span class="muted">Электронная почта</span><b class="t14">a.shorokhov@edu-campus.ru</b></div>
+          <div class="between"><span class="muted">Пароль</span><b class="t14">••••••••</b></div>
+        </div>
+      </div></main>
+      
+    </div>
+    
+    </section><section class="screen" id="s03b">
+    <div class="topbar">
+      <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
+      <div class="row">
+        <span class="muted">a_shorokhov</span>
+        <div class="avatar active">АШ</div>
+      </div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
+      <main class="main">
+      <div class="col" style="gap:4px"><div class="h1">Редактирование профиля</div><div class="sub">Измените электронную почту или пароль</div></div>
+      <div class="card" style="width:564px">
+        <div class="row">
+          <div class="avatar" style="width:56px;height:56px;font-size:18px;border-radius:12px">АШ</div>
+          <div class="col" style="gap:4px"><div class="h2">a_shorokhov</div><div class="muted">a.shorokhov@edu-campus.ru</div></div>
+        </div>
+        <div class="field"><span class="lbl">Имя пользователя</span><div class="inp dis">a_shorokhov</div></div>
+        <div class="field"><span class="lbl">Электронная почта</span><div class="inp foc">a.shorokhov@edu-campus.ru</div></div>
+        <div class="field"><span class="lbl">Новый пароль</span><div class="inp ph" style="justify-content:space-between"><span>Оставьте пустым, чтобы не менять</span><svg class="ic-eye" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666666" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div></div>
+        <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-p">Сохранить</div></div>
+      </div></main>
+      
+    </div>
+    <div class="dd" style="top:60px;right:24px;z-index:30">
       <div class="dd-i h">Профиль</div>
-      <div class="dd-i">Преподаватели</div>
       <div class="dd-sep"></div>
       <div class="dd-i er">Выйти</div>
     </div>
-      </div>
-    </div>
-    <div class="body">
-      <aside class="sidebar"><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
-      <main class="main">
-      <div class="between">
-        <div><div class="h1">Профиль</div><div class="sub">Настройки вашей учётной записи</div></div>
-        <div class="btn btn-o">Преподаватели</div>
-      </div>
-      <div class="g2" style="align-items:start">
-        <div class="card">
-          <div class="row"><div class="avatar" style="width:48px;height:48px;font-size:16px">АШ</div>
-            <div><div class="h2">a_shorokhov</div><div class="muted">a.shorokhov@edu-campus.ru • 7 модулей</div></div>
-          </div>
-          <div class="field"><span class="lbl">Имя пользователя</span><div class="inp dis">a_shorokhov</div></div>
-          <div class="field"><span class="lbl">Электронная почта</span><div class="inp foc">a.shorokhov@edu-campus.ru</div></div>
-          <div class="field"><span class="lbl">Новый пароль</span><div class="inp ph">Оставьте пустым, чтобы не менять</div></div>
-          <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-p">Сохранить</div></div>
-        </div>
-        <div class="card" style="border-color:#FECDD3;background:#FFFDFD">
-          <div class="row"><div class="h2">Удаление аккаунта</div><span class="bdg b-er">Необратимо</span></div>
-          <div class="sub">Удаление учётной записи безвозвратно удалит профиль и все связанные с ним данные.</div>
-          <div class="row" style="justify-content:flex-end"><div class="btn btn-err"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить аккаунт</div></div>
-        </div>
-      </div>
-    </main>
-      
-    </div></section><section class="screen" id="s04">
+    </section><section class="screen" id="s03c">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar active">АШ</div>
-        
       </div>
     </div>
     <div class="body">
       <aside class="sidebar"><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
       <main class="main">
-      <div class="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Профиль</div>
-      <div class="between"><div class="h1">Преподаватели</div><div class="inp" style="width:280px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span class="muted">Поиск...</span></div></div>
-      <div class="g8-4" style="align-items:start">
-        <div class="tbl"><table><thead><tr><th style="width:64px">ID</th><th style="width:196px">Пользователь</th><th style="width:240px">Почта</th><th style="width:164px">Роль</th><th style="width:94px">Модули</th></tr></thead><tbody><tr style="">
-      <td><b>#1</b></td>
-      <td><div class="row"><div class="avatar" style="width:32px;height:32px;font-size:12px">АШ</div><b>a_shorokhov</b></div></td>
-      <td>a.shorokhov@edu-campus.ru</td><td><span class="bdg b-dk">Текущий аккаунт</span></td><td>7</td>
-    </tr><tr style="background:#F7F7F7">
-      <td><b>#2</b></td>
-      <td><div class="row"><div class="avatar" style="width:32px;height:32px;font-size:12px">МС</div><b>m_sokolova</b></div></td>
-      <td>m.sokolova@edu-campus.ru</td><td><span class="bdg b-dn">Преподаватель</span></td><td>4</td>
-    </tr><tr style="">
-      <td><b>#3</b></td>
-      <td><div class="row"><div class="avatar" style="width:32px;height:32px;font-size:12px">ДВ</div><b>d_volkov</b></div></td>
-      <td>d.volkov@edu-campus.ru</td><td><span class="bdg b-dn">Преподаватель</span></td><td>3</td>
-    </tr><tr style="">
-      <td><b>#4</b></td>
-      <td><div class="row"><div class="avatar" style="width:32px;height:32px;font-size:12px">ЕМ</div><b>e_morozova</b></div></td>
-      <td>e.morozova@edu-campus.ru</td><td><span class="bdg b-dn">Методист</span></td><td>5</td>
-    </tr></tbody></table></div>
-        <div class="card">
-          <div class="row"><div class="avatar" style="width:48px;height:48px;font-size:16px">МС</div>
-            <div><div class="h2">m_sokolova</div><div class="muted">m.sokolova@edu-campus.ru</div></div>
-          </div>
-          <div class="card-g" style="padding:16px"><div class="sub">Доступ к редактированию и удалению доступен только для собственного профиля.</div></div>
+      <div class="between" style="position:relative">
+        <div class="col" style="gap:4px"><div class="h1">Профиль</div><div class="sub">Данные вашей учётной записи</div></div>
+        <div class="row">
+          <div class="btn btn-o"><svg class="ic-logout" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg> Выйти</div>
+          <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
+        </div>
+        <div class="dd" style="top:52px;right:0">
+          <div class="dd-i h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Редактировать</div>
+          <div class="dd-sep"></div>
+          <div class="dd-i er"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить аккаунт</div>
         </div>
       </div>
-    </main>
+      <div class="card" style="width:564px">
+        <div class="row">
+          <div class="avatar" style="width:56px;height:56px;font-size:18px;border-radius:12px">АШ</div>
+          <div class="col" style="gap:4px"><div class="h2">a_shorokhov</div><div class="muted">7 модулей • 8 файлов</div></div>
+        </div>
+        <div class="col" style="gap:12px;border-top:1px solid #EAEAEA;padding-top:16px">
+          <div class="between"><span class="muted">Имя пользователя</span><b class="t14">a_shorokhov</b></div>
+          <div class="between"><span class="muted">Электронная почта</span><b class="t14">a.shorokhov@edu-campus.ru</b></div>
+          <div class="between"><span class="muted">Пароль</span><b class="t14">••••••••</b></div>
+        </div>
+      </div></main>
       
-    </div></section><section class="screen" id="s05">
+    </div>
+    
+    <div class="ov"><div class="modal">
+      <div class="h2">Удалить аккаунт?</div>
+      <div class="sub">Профиль <b>a_shorokhov</b>, все ваши модули, запуски, материалы и заметки будут удалены безвозвратно.</div>
+      <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-err"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить аккаунт</div></div>
+    </div></div></section><section class="screen" id="s05">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -298,59 +325,60 @@ tr:last-child td { border-bottom: none; }
         <div class="h3">Вайб-кодинг и AI-разработка</div>
         <div class="sub" style="font-size:12px;line-height:16px">Создание приложений с помощью ИИ: постановка задач, проверка кода и архитектура.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 3</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 3</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">UX/UI</div>
         <div class="sub" style="font-size:12px;line-height:16px">Проектирование удобных интерфейсов: исследование пользователей и прототипирование.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 1</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 1</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">Backend-разработка</div>
         <div class="sub" style="font-size:12px;line-height:16px">Серверная часть веб-приложений, проектирование API и работа с базами данных.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 2</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 2</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">Web Development</div>
         <div class="sub" style="font-size:12px;line-height:16px">Полный цикл веб-разработки: интерфейс, серверная часть и публикация проекта.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 3</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 3</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">Базы данных</div>
         <div class="sub" style="font-size:12px;line-height:16px">Устройство реляционных баз данных, нормализация схем и оптимизация запросов.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 2</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 2</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">Frontend-разработка</div>
         <div class="sub" style="font-size:12px;line-height:16px">Интерфейсы веб-приложений, адаптивная вёрстка и управление состоянием.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 2</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 2</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">Операционные системы</div>
         <div class="sub" style="font-size:12px;line-height:16px">Настройка Linux-серверов, работа в командной строке и управление контейнерами.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 3</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 3</span></div>
     </div></div>
     </main>
       
-    </div></section><section class="screen" id="s06">
+    </div>
+    
+    </section><section class="screen" id="s06">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -369,13 +397,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s07">
+    </div>
+    
+    </section><section class="screen" id="s07">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -392,66 +421,67 @@ tr:last-child td { border-bottom: none; }
         <div class="sk" style="width:176px;height:20px"></div>
         <div style="display:flex;flex-direction:column;gap:8px"><div class="sk-l" style="width:224px;height:12px"></div><div class="sk-l" style="width:200px;height:12px"></div><div class="sk-l" style="width:144px;height:12px"></div></div>
       </div>
-      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div><div class="sk-l" style="width:64px;height:12px"></div></div>
+      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div></div>
     </div><div class="mcard" style="background:#F7F7F7;border-color:#E5E5E5">
       <div class="mcard-body">
         <div class="between"><div class="sk" style="width:32px;height:32px"></div><div class="sk-l" style="width:24px;height:24px"></div></div>
         <div class="sk" style="width:176px;height:20px"></div>
         <div style="display:flex;flex-direction:column;gap:8px"><div class="sk-l" style="width:224px;height:12px"></div><div class="sk-l" style="width:200px;height:12px"></div><div class="sk-l" style="width:144px;height:12px"></div></div>
       </div>
-      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div><div class="sk-l" style="width:64px;height:12px"></div></div>
+      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div></div>
     </div><div class="mcard" style="background:#F7F7F7;border-color:#E5E5E5">
       <div class="mcard-body">
         <div class="between"><div class="sk" style="width:32px;height:32px"></div><div class="sk-l" style="width:24px;height:24px"></div></div>
         <div class="sk" style="width:176px;height:20px"></div>
         <div style="display:flex;flex-direction:column;gap:8px"><div class="sk-l" style="width:224px;height:12px"></div><div class="sk-l" style="width:200px;height:12px"></div><div class="sk-l" style="width:144px;height:12px"></div></div>
       </div>
-      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div><div class="sk-l" style="width:64px;height:12px"></div></div>
+      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div></div>
     </div><div class="mcard" style="background:#F7F7F7;border-color:#E5E5E5">
       <div class="mcard-body">
         <div class="between"><div class="sk" style="width:32px;height:32px"></div><div class="sk-l" style="width:24px;height:24px"></div></div>
         <div class="sk" style="width:176px;height:20px"></div>
         <div style="display:flex;flex-direction:column;gap:8px"><div class="sk-l" style="width:224px;height:12px"></div><div class="sk-l" style="width:200px;height:12px"></div><div class="sk-l" style="width:144px;height:12px"></div></div>
       </div>
-      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div><div class="sk-l" style="width:64px;height:12px"></div></div>
+      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div></div>
     </div><div class="mcard" style="background:#F7F7F7;border-color:#E5E5E5">
       <div class="mcard-body">
         <div class="between"><div class="sk" style="width:32px;height:32px"></div><div class="sk-l" style="width:24px;height:24px"></div></div>
         <div class="sk" style="width:176px;height:20px"></div>
         <div style="display:flex;flex-direction:column;gap:8px"><div class="sk-l" style="width:224px;height:12px"></div><div class="sk-l" style="width:200px;height:12px"></div><div class="sk-l" style="width:144px;height:12px"></div></div>
       </div>
-      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div><div class="sk-l" style="width:64px;height:12px"></div></div>
+      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div></div>
     </div><div class="mcard" style="background:#F7F7F7;border-color:#E5E5E5">
       <div class="mcard-body">
         <div class="between"><div class="sk" style="width:32px;height:32px"></div><div class="sk-l" style="width:24px;height:24px"></div></div>
         <div class="sk" style="width:176px;height:20px"></div>
         <div style="display:flex;flex-direction:column;gap:8px"><div class="sk-l" style="width:224px;height:12px"></div><div class="sk-l" style="width:200px;height:12px"></div><div class="sk-l" style="width:144px;height:12px"></div></div>
       </div>
-      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div><div class="sk-l" style="width:64px;height:12px"></div></div>
+      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div></div>
     </div><div class="mcard" style="background:#F7F7F7;border-color:#E5E5E5">
       <div class="mcard-body">
         <div class="between"><div class="sk" style="width:32px;height:32px"></div><div class="sk-l" style="width:24px;height:24px"></div></div>
         <div class="sk" style="width:176px;height:20px"></div>
         <div style="display:flex;flex-direction:column;gap:8px"><div class="sk-l" style="width:224px;height:12px"></div><div class="sk-l" style="width:200px;height:12px"></div><div class="sk-l" style="width:144px;height:12px"></div></div>
       </div>
-      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div><div class="sk-l" style="width:64px;height:12px"></div></div>
+      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div></div>
     </div><div class="mcard" style="background:#F7F7F7;border-color:#E5E5E5">
       <div class="mcard-body">
         <div class="between"><div class="sk" style="width:32px;height:32px"></div><div class="sk-l" style="width:24px;height:24px"></div></div>
         <div class="sk" style="width:176px;height:20px"></div>
         <div style="display:flex;flex-direction:column;gap:8px"><div class="sk-l" style="width:224px;height:12px"></div><div class="sk-l" style="width:200px;height:12px"></div><div class="sk-l" style="width:144px;height:12px"></div></div>
       </div>
-      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div><div class="sk-l" style="width:64px;height:12px"></div></div>
+      <div class="mcard-foot" style="border-color:#E5E5E5"><div class="sk" style="width:72px;height:12px"></div></div>
     </div></div>
     </main>
       
-    </div></section><section class="screen" id="s08">
+    </div>
+    
+    </section><section class="screen" id="s08">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -465,64 +495,65 @@ tr:last-child td { border-bottom: none; }
         <div class="h3">Вайб-кодинг и AI-разработка</div>
         <div class="sub" style="font-size:12px;line-height:16px">Создание приложений с помощью ИИ: постановка задач, проверка кода и архитектура.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 3</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 3</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">UX/UI</div>
         <div class="sub" style="font-size:12px;line-height:16px">Проектирование удобных интерфейсов: исследование пользователей и прототипирование.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 1</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 1</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">Backend-разработка</div>
         <div class="sub" style="font-size:12px;line-height:16px">Серверная часть веб-приложений, проектирование API и работа с базами данных.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 2</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 2</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">Web Development</div>
         <div class="sub" style="font-size:12px;line-height:16px">Полный цикл веб-разработки: интерфейс, серверная часть и публикация проекта.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 3</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 3</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">Базы данных</div>
         <div class="sub" style="font-size:12px;line-height:16px">Устройство реляционных баз данных, нормализация схем и оптимизация запросов.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 2</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 2</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">Frontend-разработка</div>
         <div class="sub" style="font-size:12px;line-height:16px">Интерфейсы веб-приложений, адаптивная вёрстка и управление состоянием.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 2</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 2</span></div>
     </div><div class="mcard">
       <div class="mcard-body">
         <div class="between"><div class="mcard-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span></div>
         <div class="h3">Операционные системы</div>
         <div class="sub" style="font-size:12px;line-height:16px">Настройка Linux-серверов, работа в командной строке и управление контейнерами.</div>
       </div>
-      <div class="mcard-foot"><span>Запуски: 3</span><span class="muted">Открыть →</span></div>
+      <div class="mcard-foot"><span>Запуски: 3</span></div>
     </div></div>
     </main>
-      <div class="ov"><div class="modal">
+      
+    </div>
+    
+    <div class="ov"><div class="modal">
       <div class="h1" style="font-size:24px;line-height:32px">Создать модуль</div>
       <div class="field"><span class="lbl">Название модуля</span><div class="inp ph">Введите название модуля...</div></div>
       <div class="field"><span class="lbl">Описание модуля</span><div class="ta ph">Введите описание модуля...</div></div>
       <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-p">Создать</div></div>
-    </div></div>
-    </div></section><section class="screen" id="s09">
+    </div></div></section><section class="screen" id="s09">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -530,37 +561,114 @@ tr:last-child td { border-bottom: none; }
       <main class="main">
       <div class="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Все модули</div>
       <div class="between" style="position:relative">
-        <div><div class="h1">Вайб-кодинг и инструменты AI-разработки</div><div class="sub">Создание приложений с помощью ИИ: постановка задач, проверка кода и архитектура.</div></div>
+        <div class="col" style="gap:4px;width:760px">
+          <div class="h1">Вайб-кодинг и инструменты AI-разработки</div>
+          <div class="sub">Создание приложений с помощью ИИ: постановка задач, проверка сгенерированного кода и архитектура.</div>
+        </div>
         <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
-        <div class="dd" style="top:48px;right:0">
-          <div class="dd-i h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Редактировать</div>
-          <div class="dd-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg> Спросить ассистента</div>
-          <div class="dd-sep"></div>
-          <div class="dd-i er"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить модуль</div>
+      </div>
+      <div class="between">
+        <div class="row"><div class="h2">Запуски</div><span class="h2" style="color:#8C8C8C">3</span></div>
+        <div class="row">
+          <div class="seg"><div class="seg-i active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg> Таблица</div><div class="seg-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Карточки</div></div>
+          <div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Создать запуск</div>
         </div>
       </div>
-      <div class="g2" style="align-items:start">
-        <div class="card">
-          <div class="h2">Редактировать модуль</div>
-          <div class="field"><span class="lbl">Название модуля</span><div class="inp foc">Вайб-кодинг и инструменты AI-разработки</div></div>
-          <div class="field"><span class="lbl">Описание модуля</span><div class="ta">Создание приложений с помощью ИИ: постановка задач, проверка сгенерированного кода и проектирование архитектуры.</div></div>
-          <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-p">Сохранить</div></div>
-        </div>
-        <div class="card" style="border-color:#FECDD3;background:#FFFDFD">
-          <div class="h2">Удалить модуль?</div>
-          <div class="sub">Будут удалены модуль «Вайб-кодинг и инструменты AI-разработки» и все 3 его запуска вместе с материалами и заметками.</div>
-          <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-err"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить</div></div>
-        </div>
-      </div>
-    </main>
+      <div class="tbl"><table><thead><tr><th style="width:392px">Название</th><th style="width:280px">Даты</th><th style="width:208px">Статус</th><th style="width:160px">Участники</th><th style="width:110px"></th></tr></thead><tbody>
+        <tr><td><b>Весна 2027</b><div class="muted">Весна 2027 • Копия «Осень 2026»</div></td><td>1 апр. — 31 мая 2027</td><td><span class="bdg b-dr">Черновик</span></td><td><b>24</b></td><td><div style="display:flex;justify-content:flex-end"><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div></td></tr>
+        <tr><td><b>Осень 2026</b><div class="muted">Осень 2026 • Копия «Осень 2025»</div></td><td>1 сент. — 31 окт. 2026</td><td><span class="bdg b-ac">В процессе</span></td><td><b>24</b></td><td><div style="display:flex;justify-content:flex-end"><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div></td></tr>
+        <tr><td><b>Осень 2025</b><div class="muted">Осень 2025</div></td><td>1 сент. — 31 окт. 2025</td><td><span class="bdg b-dn">Завершён</span></td><td><b>24</b></td><td><div style="display:flex;justify-content:flex-end"><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div></td></tr>
+      </tbody></table></div></main>
       
-    </div></section><section class="screen" id="s10">
+    </div>
+    <div class="dd" style="top:188px;right:24px;z-index:20">
+      <div class="dd-i h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Редактировать</div>
+      <div class="dd-sep"></div>
+      <div class="dd-i er"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить модуль</div>
+    </div>
+    </section><section class="screen" id="s09b">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
+      </div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><div class="nav active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
+      <main class="main">
+      <div class="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Все модули</div>
+      <div class="between" style="position:relative">
+        <div class="col" style="gap:4px;width:760px">
+          <div class="h1">Вайб-кодинг и инструменты AI-разработки</div>
+          <div class="sub">Создание приложений с помощью ИИ: постановка задач, проверка сгенерированного кода и архитектура.</div>
+        </div>
+        <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
+      </div>
+      <div class="between">
+        <div class="row"><div class="h2">Запуски</div><span class="h2" style="color:#8C8C8C">3</span></div>
+        <div class="row">
+          <div class="seg"><div class="seg-i active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg> Таблица</div><div class="seg-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Карточки</div></div>
+          <div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Создать запуск</div>
+        </div>
+      </div>
+      <div class="tbl"><table><thead><tr><th style="width:392px">Название</th><th style="width:280px">Даты</th><th style="width:208px">Статус</th><th style="width:160px">Участники</th><th style="width:110px"></th></tr></thead><tbody>
+        <tr><td><b>Весна 2027</b><div class="muted">Весна 2027 • Копия «Осень 2026»</div></td><td>1 апр. — 31 мая 2027</td><td><span class="bdg b-dr">Черновик</span></td><td><b>24</b></td><td><div style="display:flex;justify-content:flex-end"><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div></td></tr>
+        <tr><td><b>Осень 2026</b><div class="muted">Осень 2026 • Копия «Осень 2025»</div></td><td>1 сент. — 31 окт. 2026</td><td><span class="bdg b-ac">В процессе</span></td><td><b>24</b></td><td><div style="display:flex;justify-content:flex-end"><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div></td></tr>
+        <tr><td><b>Осень 2025</b><div class="muted">Осень 2025</div></td><td>1 сент. — 31 окт. 2025</td><td><span class="bdg b-dn">Завершён</span></td><td><b>24</b></td><td><div style="display:flex;justify-content:flex-end"><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div></td></tr>
+      </tbody></table></div></main>
+      
+    </div>
+    
+    <div class="ov"><div class="modal">
+      <div class="h1" style="font-size:24px;line-height:32px">Редактировать модуль</div>
+      <div class="field"><span class="lbl">Название модуля</span><div class="inp foc">Вайб-кодинг и инструменты AI-разработки</div></div>
+      <div class="field"><span class="lbl">Описание модуля</span><div class="ta">Создание приложений с помощью ИИ: постановка задач, проверка сгенерированного кода и проектирование архитектуры.</div></div>
+      <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-p">Сохранить</div></div>
+    </div></div></section><section class="screen" id="s09c">
+    <div class="topbar">
+      <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
+      <div class="row">
+        <span class="muted">a_shorokhov</span>
+        <div class="avatar">АШ</div>
+      </div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><div class="nav active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
+      <main class="main">
+      <div class="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Все модули</div>
+      <div class="between" style="position:relative">
+        <div class="col" style="gap:4px;width:760px">
+          <div class="h1">Вайб-кодинг и инструменты AI-разработки</div>
+          <div class="sub">Создание приложений с помощью ИИ: постановка задач, проверка сгенерированного кода и архитектура.</div>
+        </div>
+        <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
+      </div>
+      <div class="between">
+        <div class="row"><div class="h2">Запуски</div><span class="h2" style="color:#8C8C8C">3</span></div>
+        <div class="row">
+          <div class="seg"><div class="seg-i active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg> Таблица</div><div class="seg-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Карточки</div></div>
+          <div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Создать запуск</div>
+        </div>
+      </div>
+      <div class="tbl"><table><thead><tr><th style="width:392px">Название</th><th style="width:280px">Даты</th><th style="width:208px">Статус</th><th style="width:160px">Участники</th><th style="width:110px"></th></tr></thead><tbody>
+        <tr><td><b>Весна 2027</b><div class="muted">Весна 2027 • Копия «Осень 2026»</div></td><td>1 апр. — 31 мая 2027</td><td><span class="bdg b-dr">Черновик</span></td><td><b>24</b></td><td><div style="display:flex;justify-content:flex-end"><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div></td></tr>
+        <tr><td><b>Осень 2026</b><div class="muted">Осень 2026 • Копия «Осень 2025»</div></td><td>1 сент. — 31 окт. 2026</td><td><span class="bdg b-ac">В процессе</span></td><td><b>24</b></td><td><div style="display:flex;justify-content:flex-end"><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div></td></tr>
+        <tr><td><b>Осень 2025</b><div class="muted">Осень 2025</div></td><td>1 сент. — 31 окт. 2025</td><td><span class="bdg b-dn">Завершён</span></td><td><b>24</b></td><td><div style="display:flex;justify-content:flex-end"><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div></td></tr>
+      </tbody></table></div></main>
+      
+    </div>
+    
+    <div class="ov"><div class="modal">
+      <div class="h2">Удалить модуль?</div>
+      <div class="sub">Будут удалены модуль «Вайб-кодинг и инструменты AI-разработки» и все 3 его запуска вместе с материалами и заметками.</div>
+      <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-err"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить модуль</div></div>
+    </div></div></section><section class="screen" id="s10">
+    <div class="topbar">
+      <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
+      <div class="row">
+        <span class="muted">a_shorokhov</span>
+        <div class="avatar">АШ</div>
       </div>
     </div>
     <div class="body">
@@ -572,7 +680,7 @@ tr:last-child td { border-bottom: none; }
           <div class="h1">Вайб-кодинг и инструменты AI-разработки</div>
           <div class="sub">Создание приложений с помощью ИИ: постановка задач, проверка сгенерированного кода и архитектура.</div>
         </div>
-        <div class="row"><div class="btn btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg> Ассистент</div><div class="btn btn-s btn-ic" style="width:40px;height:40px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div></div>
+        <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
       </div>
       <div class="between">
         <div class="row"><div class="h2">Запуски</div><span class="h2" style="color:#8C8C8C">3</span></div>
@@ -593,22 +701,21 @@ tr:last-child td { border-bottom: none; }
       <td><b>Осень 2025</b><div class="muted">Осень 2025</div></td>
       <td>1 сент. — 31 окт. 2025</td><td><span class="bdg b-dn">Завершён</span></td><td><b>24</b></td>
       <td><div style="display:flex;justify-content:flex-end"><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div></td>
-    </tr></tbody></table></div><div class="dd" style="top:316px;right:40px">
-      <div class="dd-i h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg> Открыть запуск</div>
-      <div class="dd-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Редактировать</div>
-      <div class="dd-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Скопировать</div>
-      <div class="dd-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg> Ретроспектива</div>
+    </tr></tbody></table></div></main>
+      
+    </div>
+    <div class="dd" style="top:372px;right:40px;z-index:20">
+      <div class="dd-i h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Редактировать</div>
+      <div class="dd-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Скопировать запуск</div>
       <div class="dd-sep"></div>
       <div class="dd-i er"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить запуск</div>
-    </div></main>
-      
-    </div></section><section class="screen" id="s11">
+    </div>
+    </section><section class="screen" id="s11">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -620,7 +727,7 @@ tr:last-child td { border-bottom: none; }
           <div class="h1">Вайб-кодинг и инструменты AI-разработки</div>
           <div class="sub">Создание приложений с помощью ИИ: постановка задач, проверка сгенерированного кода и архитектура.</div>
         </div>
-        <div class="row"><div class="btn btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg> Ассистент</div><div class="btn btn-s btn-ic" style="width:40px;height:40px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div></div>
+        <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
       </div>
       <div class="between">
         <div class="row"><div class="h2">Запуски</div><span class="h2" style="color:#8C8C8C">3</span></div>
@@ -628,48 +735,51 @@ tr:last-child td { border-bottom: none; }
           <div class="seg"><div class="seg-i "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg> Таблица</div><div class="seg-i active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Карточки</div></div>
           <div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Создать запуск</div>
         </div>
-      </div><div class="g3"><div class="card-g" style="height:264px;justify-content:space-between">
+      </div><div class="g3"><div class="card-g" style="height:240px;justify-content:space-between;position:relative">
       <div class="col" style="gap:12px">
-        <div class="between"><span class="bdg b-dr">Черновик</span><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></span></div>
+        <div class="between"><span class="bdg b-dr">Черновик</span><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div>
         <div><div class="h2">Весна 2027</div><div class="muted">1 апр. — 31 мая 2027 • Участники: 24</div></div>
         <div class="sub" style="font-size:12px;line-height:16px">Добавлен блок по локальным LLM и проверке безопасности; обновлён кейс недели 3.</div>
-        <div class="row" style="gap:8px"><span class="bdg b-dn">Разд.: 3</span><span class="bdg b-dn">Мат.: 6</span><span class="bdg b-dn">Зам.: 1</span></div>
+        <div class="row" style="gap:8px"><span class="bdg b-dn">Материалы: 6</span><span class="bdg b-dn">Заметки: 1</span></div>
       </div>
-      <div class="between" style="height:48px;border-top:1px solid #E0E0E0;align-items:flex-end">
+      <div class="between" style="height:40px;border-top:1px solid #E0E0E0;align-items:flex-end">
         <span class="muted">Из «Осень 2026»</span>
-        <div class="row" style="gap:8px"><div class="btn btn-sm btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Копия</div><div class="btn btn-sm btn-p">Открыть</div></div>
       </div>
-    </div><div class="card-g" style="height:264px;justify-content:space-between">
+    </div><div class="card-g" style="height:240px;justify-content:space-between;position:relative">
       <div class="col" style="gap:12px">
-        <div class="between"><span class="bdg b-ac">В процессе</span><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></span></div>
+        <div class="between"><span class="bdg b-ac">В процессе</span><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div>
         <div><div class="h2">Осень 2026</div><div class="muted">1 сент. — 31 окт. 2026 • Участники: 24</div></div>
         <div class="sub" style="font-size:12px;line-height:16px">Введено парное код-ревью и чек-лист безопасности перед защитой MVP.</div>
-        <div class="row" style="gap:8px"><span class="bdg b-dn">Разд.: 3</span><span class="bdg b-dn">Мат.: 6</span><span class="bdg b-dn">Зам.: 3</span></div>
+        <div class="row" style="gap:8px"><span class="bdg b-dn">Материалы: 6</span><span class="bdg b-dn">Заметки: 3</span></div>
       </div>
-      <div class="between" style="height:48px;border-top:1px solid #E0E0E0;align-items:flex-end">
+      <div class="between" style="height:40px;border-top:1px solid #E0E0E0;align-items:flex-end">
         <span class="muted">Из «Осень 2025»</span>
-        <div class="row" style="gap:8px"><div class="btn btn-sm btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Копия</div><div class="btn btn-sm btn-p">Открыть</div></div>
       </div>
-    </div><div class="card-g" style="height:264px;justify-content:space-between">
+    </div><div class="card-g" style="height:240px;justify-content:space-between;position:relative">
       <div class="col" style="gap:12px">
-        <div class="between"><span class="bdg b-dn">Завершён</span><span style="color:#666"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></span></div>
+        <div class="between"><span class="bdg b-dn">Завершён</span><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div>
         <div><div class="h2">Осень 2025</div><div class="muted">1 сент. — 31 окт. 2025 • Участники: 24</div></div>
         <div class="sub" style="font-size:12px;line-height:16px">Пилотный запуск модуля. Сформирован базовый набор материалов и рубрикатор.</div>
-        <div class="row" style="gap:8px"><span class="bdg b-dn">Разд.: 3</span><span class="bdg b-dn">Мат.: 5</span><span class="bdg b-dn">Зам.: 4</span></div>
+        <div class="row" style="gap:8px"><span class="bdg b-dn">Материалы: 5</span><span class="bdg b-dn">Заметки: 4</span></div>
       </div>
-      <div class="between" style="height:48px;border-top:1px solid #E0E0E0;align-items:flex-end">
+      <div class="between" style="height:40px;border-top:1px solid #E0E0E0;align-items:flex-end">
         <span class="muted">Исходный запуск</span>
-        <div class="row" style="gap:8px"><div class="btn btn-sm btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Копия</div><div class="btn btn-sm btn-p">Открыть</div></div>
       </div>
     </div></div></main>
       
-    </div></section><section class="screen" id="s12">
+    </div>
+    <div class="dd" style="top:340px;left:388px;z-index:20">
+      <div class="dd-i h"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Редактировать</div>
+      <div class="dd-i"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Скопировать запуск</div>
+      <div class="dd-sep"></div>
+      <div class="dd-i er"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить запуск</div>
+    </div>
+    </section><section class="screen" id="s12">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -681,7 +791,7 @@ tr:last-child td { border-bottom: none; }
           <div class="h1">Вайб-кодинг и инструменты AI-разработки</div>
           <div class="sub">Создание приложений с помощью ИИ: постановка задач, проверка сгенерированного кода и архитектура.</div>
         </div>
-        <div class="row"><div class="btn btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg> Ассистент</div><div class="btn btn-s btn-ic" style="width:40px;height:40px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div></div>
+        <div class="btn btn-s"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> Действия</div>
       </div>
       <div class="between">
         <div class="row"><div class="h2">Запуски</div><span class="h2" style="color:#8C8C8C">0</span></div>
@@ -697,13 +807,14 @@ tr:last-child td { border-bottom: none; }
         <div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Создать первый запуск</div>
       </div></main>
       
-    </div></section><section class="screen" id="s13">
+    </div>
+    
+    </section><section class="screen" id="s13">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -715,7 +826,7 @@ tr:last-child td { border-bottom: none; }
           <div class="sk" style="width:560px;height:36px"></div>
           <div class="sk-l" style="width:680px;height:16px"></div>
         </div>
-        <div class="row"><div class="sk-l" style="width:128px;height:40px;border-radius:8px"></div><div class="sk-l" style="width:40px;height:40px;border-radius:8px"></div></div>
+        <div class="sk-l" style="width:120px;height:40px;border-radius:8px"></div>
       </div>
       <div class="between">
         <div class="sk" style="width:144px;height:28px"></div>
@@ -747,13 +858,14 @@ tr:last-child td { border-bottom: none; }
       <td><div style="display:flex;justify-content:flex-end"><div class="sk-l" style="width:32px;height:32px"></div></div></td>
     </tr></tbody></table></div></main>
       
-    </div></section><section class="screen" id="s14">
+    </div>
+    
+    </section><section class="screen" id="s14">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -783,13 +895,14 @@ tr:last-child td { border-bottom: none; }
       <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-p">Следующий шаг</div></div>
     </main>
       
-    </div></section><section class="screen" id="s15">
+    </div>
+    
+    </section><section class="screen" id="s15">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -802,33 +915,75 @@ tr:last-child td { border-bottom: none; }
       </div>
       <div class="tabs"><div class="tab active">Основные сведения</div><div class="tab">Паспорт</div><div class="tab">Образовательный замысел</div><div class="tab">Проект</div><div class="tab">Материалы</div></div>
       <div class="g2" style="align-items:start">
-        <div class="card">
-          <div class="h3">Параметры нового запуска</div>
-          <div class="field"><span class="lbl">Название запуска</span><div class="inp foc">Весна 2027</div></div>
-          <div style="display:grid;grid-template-columns:252px 252px;gap:16px">
+        <div class="col">
+          <div class="field"><span class="lbl">Название запуска</span><div class="inp foc">Копия «Осень 2026»</div></div>
+          <div style="display:grid;grid-template-columns:274px 274px;gap:16px">
             <div class="field"><span class="lbl">Год</span><div class="inp">2027</div></div>
             <div class="field"><span class="lbl">Семестр</span><div class="inp">Весна</div></div>
+            <div class="field"><span class="lbl">Дата начала</span><div class="inp">01.04.2027</div></div>
+            <div class="field"><span class="lbl">Дата окончания</span><div class="inp">31.05.2027</div></div>
           </div>
           <div class="field"><span class="lbl">Источник копирования</span><div class="inp dis">Осень 2026</div></div>
         </div>
-        <div class="card">
-          <div class="between"><div class="h3">Переносимые материалы</div><span class="bdg b-dn">Выбрано 3 из 4</span></div>
-          <div class="between" style="height:40px;padding:0 12px;background:#F7F7F7;border-radius:8px;font-size:12px"><span>☑ Тематический план модуля</span><span class="bdg b-dn">План</span></div>
-          <div class="between" style="height:40px;padding:0 12px;background:#F7F7F7;border-radius:8px;font-size:12px"><span>☑ Презентация: От идеи к спецификации</span><span class="bdg b-dn">Презентация</span></div>
-          <div class="between" style="height:40px;padding:0 12px;background:#F7F7F7;border-radius:8px;font-size:12px"><span>☑ Практическое задание №2: REST API</span><span class="bdg b-dn">Задание</span></div>
-          <div class="between" style="height:40px;padding:0 12px;background:#FAFAFA;border-radius:8px;font-size:12px;color:#999"><span>☐ Архив сканов прототипов</span><span class="bdg b-er">Ошибка</span></div>
+        <div class="col">
+          <div class="field"><span class="lbl">Описание запуска</span><div class="ta">Обновлённый поток с упором на верификацию сгенерированного кода.</div></div>
+          <div class="field"><span class="lbl">Что изменилось</span><div class="ta ph">Опишите отличия от предыдущего запуска...</div></div>
         </div>
       </div>
-      <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-p">Создать копию</div></div>
+      <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-p">Следующий шаг</div></div>
     </main>
       
-    </div></section><section class="screen" id="s16">
+    </div>
+    
+    </section><section class="screen" id="s15b">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
+      </div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><div class="nav active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
+      <main class="main">
+      <div class="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Вайб-кодинг и инструменты AI-разработки</div>
+      <div class="col" style="gap:4px">
+        <div class="h1">Скопировать запуск</div>
+        <div class="sub">Перед созданием копии проверьте перенос данных и исключите устаревшие материалы</div>
+      </div>
+      <div class="tabs"><div class="tab">Основные сведения</div><div class="tab">Паспорт</div><div class="tab">Образовательный замысел</div><div class="tab">Проект</div><div class="tab active">Материалы</div></div>
+      <div class="card" style="width:760px">
+        <div class="between"><div class="h3">Перенос материалов</div><span class="bdg b-dn">Выбрано 3 из 4</span></div>
+        <div class="col" style="gap:12px">
+          <div class="between" style="height:48px;padding:0 16px;background:#F2F2F2;border-radius:8px">
+            <div class="row" style="gap:12px"><div style="width:16px;height:16px;border-radius:4px;background:#525252;color:#FFF;display:flex;align-items:center;justify-content:center;font-size:12px;line-height:16px">✓</div><span class="t14">Тематический план модуля (syllabus_ai_2026.pdf)</span></div>
+            <div class="btn btn-sm btn-s" style="background:#FFFFFF">Отмена</div>
+          </div>
+          <div class="between" style="height:48px;padding:0 16px;background:#F2F2F2;border-radius:8px">
+            <div class="row" style="gap:12px"><div style="width:16px;height:16px;border-radius:4px;background:#525252;color:#FFF;display:flex;align-items:center;justify-content:center;font-size:12px;line-height:16px">✓</div><span class="t14">От идеи к спецификации (lecture_01_spec.pptx)</span></div>
+            <div class="btn btn-sm btn-s" style="background:#FFFFFF">Отмена</div>
+          </div>
+          <div class="between" style="height:48px;padding:0 16px;background:#F2F2F2;border-radius:8px">
+            <div class="row" style="gap:12px"><div style="width:16px;height:16px;border-radius:4px;background:#525252;color:#FFF;display:flex;align-items:center;justify-content:center;font-size:12px;line-height:16px">✓</div><span class="t14">Практическое задание №2 (lab_02_api_task.docx)</span></div>
+            <div class="btn btn-sm btn-s" style="background:#FFFFFF">Отмена</div>
+          </div>
+          <div class="between" style="height:48px;padding:0 16px;background:#FAFAFA;border:1px solid #EFEFEF;border-radius:8px">
+            <div class="row" style="gap:12px"><div style="width:16px;height:16px;border-radius:4px;border:1px solid #BDBDBD;background:#FFFFFF"></div><span class="t14" style="color:#9E9E9E">Архив сканов прототипов (scan_prototypes.pdf)</span></div>
+            <div class="btn btn-sm btn-s" style="background:#FFFFFF">Выбрать</div>
+          </div>
+        </div>
+      </div>
+      <div class="row" style="justify-content:flex-end;width:760px"><div class="btn btn-g">Назад</div><div class="btn btn-p">Создать копию</div></div>
+    </main>
+      
+    </div>
+    
+    </section><section class="screen" id="s16">
+    <div class="topbar">
+      <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
+      <div class="row">
+        <span class="muted">a_shorokhov</span>
+        <div class="avatar">АШ</div>
       </div>
     </div>
     <div class="body">
@@ -869,13 +1024,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s17">
+    </div>
+    
+    </section><section class="screen" id="s17">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -900,13 +1056,14 @@ tr:last-child td { border-bottom: none; }
       <div class="field"><span class="lbl">Аннотация</span><div class="ta">Интенсивный практический модуль по разработке веб-сервисов с применением AI-ассистентов: от постановки задачи до верификации кода и защиты MVP.</div></div>
     </main>
       
-    </div></section><section class="screen" id="s18">
+    </div>
+    
+    </section><section class="screen" id="s18">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -936,13 +1093,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s19">
+    </div>
+    
+    </section><section class="screen" id="s19">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -985,13 +1143,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s20">
+    </div>
+    
+    </section><section class="screen" id="s20">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1029,13 +1188,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s21">
+    </div>
+    
+    </section><section class="screen" id="s21">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1043,7 +1203,7 @@ tr:last-child td { border-bottom: none; }
       <main class="main">
       <div class="between">
         <div><div class="back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Вайб-кодинг и AI-разработка / Осень 2026</div><div class="h1">Разделы и материалы</div></div>
-        <div class="row"><div class="btn btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Создать раздел</div><div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5M12 3v12"/></svg> Загрузить материал</div></div>
+        <div class="row"><div class="btn btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Создать раздел</div><div class="btn btn-p"><svg class="ic-upload" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5M12 3v12"/></svg> Загрузить материал</div></div>
       </div>
       <div class="tabs"><div class="tab ">Обзор</div><div class="tab ">Форма запуска</div><div class="tab active">Разделы и материалы</div><div class="tab ">Заметки (3)</div><div class="tab ">Рефлексия</div><div class="tab ">Ретроспектива</div><div class="tab ">Прошлый запуск</div></div>
       <div class="between">
@@ -1088,13 +1248,14 @@ tr:last-child td { border-bottom: none; }
       <div class="toast"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Ссылка на скачивание syllabus_ai_2026.pdf готова</div>
     </main>
       
-    </div></section><section class="screen" id="s22">
+    </div>
+    
+    </section><section class="screen" id="s22">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1125,22 +1286,26 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s23">
+    </div>
+    
+    </section><section class="screen" id="s23">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
       <aside class="sidebar"><div class="nav active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
       <main class="main"><div class="h1">Разделы и материалы</div><div class="tabs"><div class="tab ">Обзор</div><div class="tab ">Форма запуска</div><div class="tab active">Разделы и материалы</div><div class="tab ">Заметки (3)</div><div class="tab ">Рефлексия</div><div class="tab ">Ретроспектива</div><div class="tab ">Прошлый запуск</div></div></main>
-      <div class="ov"><div class="modal modal-lg">
+      
+    </div>
+    
+    <div class="ov"><div class="modal modal-lg">
       <div class="h2">Загрузить материал</div>
       <div style="border:1px dashed #8C8C8C;border-radius:12px;background:#FAFAFA;padding:20px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5M12 3v12"/></svg>
+        <svg class="ic-upload" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5M12 3v12"/></svg>
         <div class="t14"><b>Перетащите файл сюда</b> или выберите на компьютере</div>
         <div class="muted">PDF, DOCX, PPTX, XLSX, TXT, CSV, PNG, JPG • до 5 МБ</div>
         <div class="row" style="height:32px;padding:0 12px;background:#FFF;border:1px solid #DCDCDC;border-radius:8px;font-size:12px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg><b>lab_02_api_task.docx</b><span class="muted">640 КБ</span></div>
@@ -1152,15 +1317,13 @@ tr:last-child td { border-bottom: none; }
         <div class="field"><span class="lbl">Порядок</span><div class="inp">1</div></div>
       </div>
       <div class="field"><span class="lbl">Описание</span><div class="inp ph">Краткая заметка о материале...</div></div>
-      <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5M12 3v12"/></svg> Загрузить</div></div>
-    </div></div>
-    </div></section><section class="screen" id="s24">
+      <div class="row" style="justify-content:flex-end"><div class="btn btn-g">Отмена</div><div class="btn btn-p"><svg class="ic-upload" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5M12 3v12"/></svg> Загрузить</div></div>
+    </div></div></section><section class="screen" id="s24">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1195,13 +1358,14 @@ tr:last-child td { border-bottom: none; }
         <div class="row"><div class="btn btn-sm btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Копировать</div><div class="btn btn-sm btn-p">Сохранить</div></div>
       </div>
     </div>
-    </div></section><section class="screen" id="s25">
+    </div>
+    
+    </section><section class="screen" id="s25">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1230,13 +1394,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s26">
+    </div>
+    
+    </section><section class="screen" id="s26">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1265,18 +1430,19 @@ tr:last-child td { border-bottom: none; }
           <div style="width:48px;height:48px;border-radius:12px;background:#EBEBEB;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg></div>
           <div class="h2">Разделы и материалы не добавлены</div>
           <div class="sub" style="width:360px">Создайте структуру разделов по неделям или сразу загрузите материалы запуска.</div>
-          <div class="row"><div class="btn btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Создать раздел</div><div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5M12 3v12"/></svg> Загрузить</div></div>
+          <div class="row"><div class="btn btn-o"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Создать раздел</div><div class="btn btn-p"><svg class="ic-upload" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5M12 3v12"/></svg> Загрузить</div></div>
         </div>
       </div>
     </main>
       
-    </div></section><section class="screen" id="s27">
+    </div>
+    
+    </section><section class="screen" id="s27">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1319,19 +1485,23 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s28">
+    </div>
+    
+    </section><section class="screen" id="s28">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
       <aside class="sidebar"><div class="nav active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>Модули</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg><span>Библиотека</span></div><div class="nav "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></svg><span>Ассистент</span></div></aside>
       <main class="main"><div class="h1">Заметки</div><div class="tabs"><div class="tab ">Обзор</div><div class="tab ">Форма запуска</div><div class="tab ">Разделы и материалы</div><div class="tab active">Заметки (3)</div><div class="tab ">Рефлексия</div><div class="tab ">Ретроспектива</div><div class="tab ">Прошлый запуск</div></div></main>
-      <div class="ov"><div class="modal modal-lg">
+      
+    </div>
+    
+    <div class="ov"><div class="modal modal-lg">
       <div class="h2">Редактировать заметку</div>
       <div class="field"><span class="lbl">Заголовок</span><div class="inp foc">Сложности с Docker на неделе 3</div></div>
       <div style="display:grid;grid-template-columns:136px 136px 136px 136px;gap:12px">
@@ -1347,14 +1517,12 @@ tr:last-child td { border-bottom: none; }
         <div class="field"><span class="lbl">Решение</span><div class="inp">Devcontainer</div></div>
       </div>
       <div class="between"><div class="btn btn-sm btn-err"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg> Удалить</div><div class="row"><div class="btn btn-g">Отмена</div><div class="btn btn-p">Сохранить</div></div></div>
-    </div></div>
-    </div></section><section class="screen" id="s29">
+    </div></div></section><section class="screen" id="s29">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1373,13 +1541,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s30">
+    </div>
+    
+    </section><section class="screen" id="s30">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1414,13 +1583,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s31">
+    </div>
+    
+    </section><section class="screen" id="s31">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1447,13 +1617,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s32">
+    </div>
+    
+    </section><section class="screen" id="s32">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1514,13 +1685,14 @@ tr:last-child td { border-bottom: none; }
       </div>
       <div class="muted">Удаление недоступно, пока файл привязан к материалам запуска.</div>
     </div>
-    </div></section><section class="screen" id="s33">
+    </div>
+    
+    </section><section class="screen" id="s33">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1569,13 +1741,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s34">
+    </div>
+    
+    </section><section class="screen" id="s34">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1617,13 +1790,14 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s35">
+    </div>
+    
+    </section><section class="screen" id="s35">
     <div class="topbar">
       <div class="brand"><svg width="32" height="28" viewBox="0 0 36 30" fill="none"><path d="M18 1L1 10.5L18 20L35 10.5L18 1Z" fill="#141414"/><path d="M8 15.5V23.5C8 25.5 12.5 28 18 28C23.5 28 28 25.5 28 23.5V15.5L18 21.2L8 15.5Z" fill="#141414"/><path d="M32 12.5V22" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="23.5" r="2" fill="#141414"/><path d="M14.5 7.5L21.5 13.5M21.5 7.5L14.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Модуль</span></div>
-      <div class="row" style="position:relative">
+      <div class="row">
         <span class="muted">a_shorokhov</span>
         <div class="avatar">АШ</div>
-        
       </div>
     </div>
     <div class="body">
@@ -1658,7 +1832,9 @@ tr:last-child td { border-bottom: none; }
       </div>
     </main>
       
-    </div></section><section class="screen" id="s36">
+    </div>
+    
+    </section><section class="screen" id="s36">
     <div style="width:1440px;height:810px;padding:32px;background:#FFFFFF;display:grid;grid-template-columns:448px 448px 448px;gap:24px;align-items:start">
       <div class="card">
         <div class="h2">Кнопки</div>
