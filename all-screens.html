@@ -1,14 +1,10 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"/>
 <title>Модуль — Экраны 1440x810</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <style>
-@font-face {
-  font-family: 'Inter';
-  src: url('fonts/Inter-Variable.ttf') format('truetype');
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: block;
-}
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -72,12 +68,13 @@ body {
 .back { display: inline-flex; align-items: center; gap: 8px; height: 24px; font-size: 14px; line-height: 20px; font-weight: 500; color: #333333; }
 /* Cards & surfaces: padding 16/20/24, radius 8/12 */
 .mcard {
-  width: 270px; height: 224px; background: #F7F7F7; border: 1px solid #DCDCDC; border-radius: 12px;
+  width: 270px; height: 248px; background: #F7F7F7; border: 1px solid #DCDCDC; border-radius: 12px;
   display: flex; flex-direction: column; justify-content: space-between; overflow: hidden;
 }
-.mcard-body { padding: 20px; display: flex; flex-direction: column; gap: 12px; }
-.mcard-icon { width: 32px; height: 32px; border-radius: 8px; background: #7A7A7A; color: #FFF; display: flex; align-items: center; justify-content: center; }
-.mcard-foot { height: 44px; padding: 0 20px; border-top: 1px solid #E0E0E0; display: flex; align-items: center; justify-content: space-between; font-size: 12px; line-height: 16px; font-weight: 500; color: #333333; }
+.mcard-body { padding: 20px; display: flex; flex-direction: column; gap: 12px; flex: 1; min-height: 0; }
+.mcard-body .sub { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.mcard-icon { width: 32px; height: 32px; border-radius: 8px; background: #7A7A7A; color: #FFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.mcard-foot { height: 44px; flex-shrink: 0; padding: 0 20px; border-top: 1px solid #E0E0E0; display: flex; align-items: center; justify-content: space-between; font-size: 12px; line-height: 16px; font-weight: 500; color: #333333; }
 .card { background: #FFFFFF; border: 1px solid #E0E0E0; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 16px; }
 .card-g { background: #F7F7F7; border: 1px solid #DCDCDC; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
 
@@ -735,34 +732,34 @@ tr:last-child td { border-bottom: none; }
           <div class="seg"><div class="seg-i "><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg> Таблица</div><div class="seg-i active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Карточки</div></div>
           <div class="btn btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg> Создать запуск</div>
         </div>
-      </div><div class="g3"><div class="card-g" style="height:240px;justify-content:space-between;position:relative">
+      </div><div class="g3"><div class="card-g" style="height:256px;justify-content:space-between;position:relative">
       <div class="col" style="gap:12px">
         <div class="between"><span class="bdg b-dr">Черновик</span><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div>
         <div><div class="h2">Весна 2027</div><div class="muted">1 апр. — 31 мая 2027 • Участники: 24</div></div>
         <div class="sub" style="font-size:12px;line-height:16px">Добавлен блок по локальным LLM и проверке безопасности; обновлён кейс недели 3.</div>
         <div class="row" style="gap:8px"><span class="bdg b-dn">Материалы: 6</span><span class="bdg b-dn">Заметки: 1</span></div>
       </div>
-      <div class="between" style="height:40px;border-top:1px solid #E0E0E0;align-items:flex-end">
+      <div class="between" style="height:40px;flex-shrink:0;border-top:1px solid #E0E0E0;align-items:flex-end">
         <span class="muted">Из «Осень 2026»</span>
       </div>
-    </div><div class="card-g" style="height:240px;justify-content:space-between;position:relative">
+    </div><div class="card-g" style="height:256px;justify-content:space-between;position:relative">
       <div class="col" style="gap:12px">
         <div class="between"><span class="bdg b-ac">В процессе</span><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div>
         <div><div class="h2">Осень 2026</div><div class="muted">1 сент. — 31 окт. 2026 • Участники: 24</div></div>
         <div class="sub" style="font-size:12px;line-height:16px">Введено парное код-ревью и чек-лист безопасности перед защитой MVP.</div>
         <div class="row" style="gap:8px"><span class="bdg b-dn">Материалы: 6</span><span class="bdg b-dn">Заметки: 3</span></div>
       </div>
-      <div class="between" style="height:40px;border-top:1px solid #E0E0E0;align-items:flex-end">
+      <div class="between" style="height:40px;flex-shrink:0;border-top:1px solid #E0E0E0;align-items:flex-end">
         <span class="muted">Из «Осень 2025»</span>
       </div>
-    </div><div class="card-g" style="height:240px;justify-content:space-between;position:relative">
+    </div><div class="card-g" style="height:256px;justify-content:space-between;position:relative">
       <div class="col" style="gap:12px">
         <div class="between"><span class="bdg b-dn">Завершён</span><div class="btn btn-s btn-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div></div>
         <div><div class="h2">Осень 2025</div><div class="muted">1 сент. — 31 окт. 2025 • Участники: 24</div></div>
         <div class="sub" style="font-size:12px;line-height:16px">Пилотный запуск модуля. Сформирован базовый набор материалов и рубрикатор.</div>
         <div class="row" style="gap:8px"><span class="bdg b-dn">Материалы: 5</span><span class="bdg b-dn">Заметки: 4</span></div>
       </div>
-      <div class="between" style="height:40px;border-top:1px solid #E0E0E0;align-items:flex-end">
+      <div class="between" style="height:40px;flex-shrink:0;border-top:1px solid #E0E0E0;align-items:flex-end">
         <span class="muted">Исходный запуск</span>
       </div>
     </div></div></main>
